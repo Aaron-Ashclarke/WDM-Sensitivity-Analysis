@@ -94,8 +94,8 @@ west_41st_raw_scores = {
 
 kent = bikelane("West Kent", kent_raw_scores)
 greenway = bikelane("Greenway Project", greenway_raw_scores)
-west_14_option_1 = bikelane("West 14 option 1", west_14_option_1_raw_scores)
-west_14_option_2 = bikelane("West 14 option 2", west_14_option_2_raw_scores)
+west_14_option_1 = bikelane("West 14 High Cost", west_14_option_1_raw_scores)
+west_14_option_2 = bikelane("West 14 Low Cost", west_14_option_2_raw_scores)
 west_41st = bikelane("West 41st", west_41st_raw_scores)
 
 
@@ -125,6 +125,5 @@ def get_scores(weights):
     for lane in bikelanes:
         lane.calculate_score(weights=weights)
         
-
 
 combinamute_weights()
